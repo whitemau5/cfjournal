@@ -1,12 +1,12 @@
 //go:build ignore
 
 /**
-* Problem link: 
-* Problem name: 
+* Problem link: https://codeforces.com/problemset/problem/339/D
+* Problem name: D. Xenia and Bit Operations
 * Saved at: 2026-12-21 22:28:42 +02:00
-* Notes: 
-* Thinking time: 
-* Implementation time: 
+* Notes: Used segement tree to solve this problem
+* Thinking time: 10 mins
+* Implementation time: 20 mins
  */
 
 // Generated at: 2026-12-21 21:31:41 +02:00
