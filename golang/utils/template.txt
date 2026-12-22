@@ -1,0 +1,29 @@
+// I'm so normal.
+
+package main
+
+import (
+	"fmt"
+	"os"
+)
+
+func testCase() {
+
+	//
+}
+
+func main() {
+	var tc int
+
+	fmt.Scanln(&tc)
+
+	for tc > 0 {
+		testCase()
+		tc--
+
+		if os.Getenv("LOCAL") != "" {
+
+			fmt.Println("-----------------------------")
+		}
+	}
+}
