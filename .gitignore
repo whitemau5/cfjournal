@@ -18,5 +18,7 @@ cpp/*.tmp
 cpp/*.swp
 cpp/*.bak
 
+cpp/main.cpp
+
 .DS_Store
 Thumbs.db
